@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0016-3sum-closest) |
+| [0051-n-queens](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0051-n-queens) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0219-contains-duplicate-ii) |
@@ -400,4 +401,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0852-peak-index-in-a-mountain-array) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/vaishnavip213/LeetCode-Problems/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
